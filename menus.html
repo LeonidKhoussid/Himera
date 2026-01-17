@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню — Химера</title>
+    <meta name="description" content="Меню рюмочной Химера: авторские настойки, крафтовое пиво, классические коктейли и домашняя кухня.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">Химера</a></div>
+            <ul class="nav-links">
+                <li><a href="index.html#about">О месте</a></li>
+                <li><a href="index.html#features">Особенности</a></li>
+                <li><a href="menus.html" class="active">Меню</a></li>
+                <li><a href="index.html#reviews">Отзывы</a></li>
+                <li><a href="index.html#contact">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Наши меню</h1>
+            <p class="page-subtitle">Авторские настойки, крафтовое пиво, классические коктейли и домашняя кухня</p>
+        </div>
+    </section>
+
+    <!-- Menus Gallery -->
+    <section class="menus-gallery">
+        <div class="container">
+            <div class="menu-grid">
+                <div class="menu-item" data-menu="assets/meun1.png">
+                    <img src="assets/meun1.png" alt="Меню настоек и напитков" class="menu-image">
+                    <div class="menu-overlay">
+                        <span class="menu-view-text">Открыть меню</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-menu="assets/menu2.png">
+                    <img src="assets/menu2.png" alt="Меню коктейлей" class="menu-image">
+                    <div class="menu-overlay">
+                        <span class="menu-view-text">Открыть меню</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-menu="assets/menu3.png">
+                    <img src="assets/menu3.png" alt="Меню кухни" class="menu-image">
+                    <div class="menu-overlay">
+                        <span class="menu-view-text">Открыть меню</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-menu="assets/menu4.png">
+                    <img src="assets/menu4.png" alt="Меню крафтового пива" class="menu-image">
+                    <div class="menu-overlay">
+                        <span class="menu-view-text">Открыть меню</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-menu="assets/menu5.png">
+                    <img src="assets/menu5.png" alt="Меню вин" class="menu-image">
+                    <div class="menu-overlay">
+                        <span class="menu-view-text">Открыть меню</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-menu="assets/menu6.png">
+                    <img src="assets/menu6.png" alt="Меню закусок" class="menu-image">
+                    <div class="menu-overlay">
+                        <span class="menu-view-text">Открыть меню</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Info Section -->
+    <section class="menu-info">
+        <div class="container">
+            <div class="info-cards">
+                <div class="info-card">
+                    <h3 class="info-title">Цены</h3>
+                    <p class="info-detail">Бокал пива: 250–500₽<br>Средний чек: от 1000₽<br>Уровень цен: выше среднего</p>
+                </div>
+                <div class="info-card">
+                    <h3 class="info-title">Оплата</h3>
+                    <p class="info-detail">Наличные, карты, QR-код<br>Система быстрых платежей<br>Банковский перевод</p>
+                </div>
+                <div class="info-card">
+                    <h3 class="info-title">Особенности</h3>
+                    <p class="info-detail">Авторские настойки<br>Крафтовое пиво<br>Русская кухня</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">Химера</div>
+                    <p class="footer-tagline">Рюмочная в сердце Краснодара</p>
+                </div>
+                <div class="footer-links">
+                    <a href="privacy.html">Политика конфиденциальности</a>
+                    <a href="terms.html">Пользовательское соглашение</a>
+                </div>
+                <div class="footer-info">
+                    <p>&copy; 2026 Химера. Все права защищены.</p>
+                    <p class="age-disclaimer">18+</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <script src="lightbox.js"></script>
+    <script src="animations.js"></script>
+</body>
+</html>
